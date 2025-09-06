@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAJLIS RAUDATUL UMMAH</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #fce7e7 0%, #f8cdda 100%);
+            font-family: 'Georgia', serif;
+        }
+        .hero {
+            background-image: url('https://placehold.co/1920x1080/e91e63/ffffff?text=Elegant Majlis Celebration');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .gallery img {
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            opacity: 0.8;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 1s ease-out;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <header class="bg-pink-800 text-white py-4">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-3xl font-bold">MAJLIS RAUDATUL UMMAH</h1>
+            <p class="text-lg">Majelis talim adalah taman ilmu di mana kita bisa tumbuh dan berkembang bersama-sama</p>
+        </div>
+    </header>
+
+    <section class="hero h-screen flex items-center justify-center">
+        <div class="hero-content text-center text-white">
+            <h2 class="text-5xl font-extrabold mb-4 animate-fadeIn">Selamat Datang di MAJLIS RAUDATUL UMMAH</h2>
+            <p class="text-xl mb-8 animate-fadeIn" style="animation-delay: 0.5s;">Taati guru ngaji dengan ikhlas, karena ilmu yang mereka ajarkan adalah warisan yang tak ternilai harganya..</p>
+            <button onclick="scrollToDetails()" class="bg-pink-600 hover:bg-pink-700 text-white px-6 py-3 rounded-full font-semibold animate-fadeIn" style="animation-delay: 1s;">Lihat Detail Profile Majlis</button>
+        </div>
+    </section>
+
+    <section id="details" class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-4xl font-bold mb-8 text-pink-800">Detail profile</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md animate-fadeIn">
+                    <img src="https://placehold.co/400x300/fea1a1/ffffff?text=Majlis Venue with Chandeliers and Flowers" alt="Elegant majlis venue with ornate chandeliers, white flowers, round tables for guests, soft pink lighting creating a romantic and festive atmosphere for a wedding celebration" class="w-full h-48 object-cover rounded mb-4" />
+                    <h4 class="text-2xl font-semibold mb-2">Lokasi</h4>
+                    <p class="text-lg">KP.CIRUNTEN HILIR</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md animate-fadeIn" style="animation-delay: 0.5s;">
+                    <img src="https://placehold.co/400x300/ffe4e1/ffffff?text=Majlis Program Schedule" alt="Detailed majlis program schedule displayed on a golden frame, listing event timings from welcome to dinner, with Islamic motifs and warm candlelight ambiance" class="w-full h-48 object-cover rounded mb-4" />
+                    <h4 class="text-2xl font-semibold mb-2">Jadwal</h4>
+                    <p class="text-lg"></p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md animate-fadeIn" style="animation-delay: 1s;">
+                    <img src="https://placehold.co/400x300/fdbcb4/ffffff?text=Majlis Dress Code" alt="Majlis dress code illustration showing formal attire for men and women, elegant dresses with floral accessories, in a serene indoor setting with arched windows" class="w-full h-48 object-cover rounded mb-4" />
+                    <h4 class="text-2xl font-semibold mb-2">sholawat</h4>
+                    <p class="text-lg"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gradient-to-r from-pink-100 to-purple-100">
+        <div class="container mx-auto px-4">
+            <h3 class="text-4xl font-bold text-center mb-12 text-pink-800">Galeri Majlis</h3>
+            <div class="gallery grid md:grid-cols-3 gap-6">
+                <img src="https://placehold.co/500x400/d1a3ff/ffffff?text=Couple's Romantic Moment at Majlis" alt="Romantic moment of bride and groom in traditional majlis attire, smiling together under soft rose petal decorations, gentle candlelight creating a warm and intimate wedding atmosphere" class="w-full h-64 object-cover rounded-lg shadow-md" />
+                <img src="https://placehold.co/500x400/f8cecc/ffffff?text=Majlis Feast and Decorations" alt="Lavish majlis feast table adorned with traditional dishes, fresh fruits, intricate flower arrangements, and elegant candles in a grand banquet hall setting" class="w-full h-64 object-cover rounded-lg shadow-md" />
+                <img src="https://placehold.co/500x400/ffd1dc/ffffff?text=Guests Celebrating at Majlis" alt="Joyful guests celebrating at majlis, laughing and dancing in festive attire, surrounded by twinkling lights and floral displays in a luxurious event venue" class="w-full h-64 object-cover rounded-lg shadow-md" />
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-md">
+            <h3 class="text-4xl font-bold text-center mb-8 text-pink-800">Konfirmasi Kehadiran (RSVP)</h3>
+            <form id="rsvpForm" class="bg-gray-100 p-8 rounded-lg shadow-md">
+                <label class="block mb-4">
+                    <span class="text-lg font-semibold">Nama:MELAN</span>
+                    <input id="name" type="text" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500" required>
+                </label>
+                <label class="block mb-4">
+                    <span class="text-lg font-semibold">Email:melan22@gmail.com</span>
+                    <input id="email" type="email" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500" required>
+                </label>
+                <label class="block mb-4">
+                    <span class="text-lg font-semibold">Jumlah murid:40</span>
+                    <input id="guests" type="number" min="1" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500" required>
+                </label>
+                <button type="submit" class="w-full bg-pink-600 hover:bg-pink-700 text-white py-3 px-4 rounded-md font-semibold">Kirim RSVP</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-pink-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Majlis raudatul ummah Dibuat dengan cinta.</p>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToDetails() {
+            window.scrollTo({
+                top: document.getElementById('details').offsetTop,
+                behavior: 'smooth'
+            });
+        }
+
+        document.getElementById('rsvpForm')
+        .addEventListener('submit', function(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const guests = document.getElementById('guests').value;
+            alert(`Terima kasih, ${name}! RSVP Anda untuk ${guests} tamu telah diterima.`);
+            // In a real app, send data to server here.
+        });
+    </script>
+</body>
+</html>
+</content>
+</create_file>
